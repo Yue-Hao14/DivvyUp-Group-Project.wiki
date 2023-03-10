@@ -11,7 +11,8 @@ Live site: <render address>
 
 ## Tech Stack:
 * Back-end: Python, Postgres, Flask, SQLite
-* Front-end: JavaScript, React, Redux
+* Front-end: JavaScript, React, Redux, HTML, CSS
+* Hosting: Render
 
 ## Database Schema
 
