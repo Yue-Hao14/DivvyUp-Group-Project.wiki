@@ -16,7 +16,8 @@ Live site: <render address>
 
 
 ## Database Schema
-![DivvyUpSchema](https://user-images.githubusercontent.com/105403119/224425473-1d69b33b-f5e6-4b57-a887-ef90c31009a6.PNG)
+
+![UpdatedDivvyUpSchema](https://user-images.githubusercontent.com/105403119/224441457-f73261e0-5876-4db2-93cd-6e1eb061fed7.PNG)
 
 ## API Routes
 
