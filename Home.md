@@ -14,7 +14,9 @@ Live site: <render address>
 * Front-end: JavaScript, React, Redux, HTML, CSS
 * Hosting: Render
 
+
 ## Database Schema
+![DivvyUpSchema](https://user-images.githubusercontent.com/105403119/224425473-1d69b33b-f5e6-4b57-a887-ef90c31009a6.PNG)
 
 ## API Routes
 
