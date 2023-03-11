@@ -3,7 +3,7 @@
 ## Overview:
 DivvyUp, a SplitWise clone, is a website for users to share expenses with friends and family
 
-Live site: [<render address>](https://divvyup.onrender.com/)
+Live site: [DivvyUp](https://divvyup.onrender.com/)
 
 ## Wiki Link
 * [MVP Feature List](https://github.com/Yue-Hao14/DivvyUp-Group-Project/blob/main/dev_documentation/feature_list.md)
