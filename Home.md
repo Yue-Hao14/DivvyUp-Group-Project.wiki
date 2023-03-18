@@ -16,8 +16,9 @@ Live site: [DivvyUp](https://divvyup.onrender.com/)
 
 
 ## Database Schema
+![DivvyUp DB Schema](https://user-images.githubusercontent.com/105403119/226143287-17389440-c2fc-45f0-886f-074b83c7d695.png)
 
-![UpdatedDivvyUpSchema](https://user-images.githubusercontent.com/105403119/224441457-f73261e0-5876-4db2-93cd-6e1eb061fed7.PNG)
+
 
 ## API Routes
 [Link](https://github.com/Yue-Hao14/DivvyUp-Group-Project/blob/main/dev_documentation/API_Routes.md)
