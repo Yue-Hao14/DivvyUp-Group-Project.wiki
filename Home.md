@@ -20,8 +20,10 @@ Live site: [DivvyUp](https://divvyup.onrender.com/)
 ![UpdatedDivvyUpSchema](https://user-images.githubusercontent.com/105403119/224441457-f73261e0-5876-4db2-93cd-6e1eb061fed7.PNG)
 
 ## API Routes
+[Link](https://github.com/Yue-Hao14/DivvyUp-Group-Project/blob/main/dev_documentation/API_Routes.md)
 
 ## Redux State Shape
+[Link](https://github.com/Yue-Hao14/DivvyUp-Group-Project/blob/main/dev_documentation/Redux_State.md)
 
 
 
